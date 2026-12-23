@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Bakso Pak Henri – Panel Penjual</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-bowl" viewBox="0 0 240 200">
+          <g class="o">
+            <path
+              d="M80 62c-9-12 9-20 0-36M120 66c-9-12 9-20 0-40M160 62c-9-12 9-20 0-36"
+            />
+            <path d="M30 100h180c0 52-40 84-90 84s-90-32-90-84z" />
+            <path d="M20 100h200" />
+            <circle cx="90" cy="92" r="16" />
+            <circle cx="130" cy="88" r="18" />
+            <circle cx="168" cy="94" r="14" />
+            <path d="M70 128c25 16 75 16 100 0" />
+          </g>
+        </symbol>
+        <symbol id="i-chart" viewBox="0 0 240 200">
+          <g class="o">
+            <path d="M25 175h195" />
+            <rect x="45" y="125" width="28" height="50" />
+            <rect x="88" y="95" width="28" height="80" />
+            <rect x="131" y="70" width="28" height="105" />
+            <rect x="174" y="45" width="28" height="130" />
+            <path d="M45 105l43-30 43-20 43-30" />
+            <path d="M170 14l10-14 10 10 10-10 10 14z" />
+          </g>
+        </symbol>
+        <symbol id="i-chef" viewBox="0 0 240 200">
+          <g class="o">
+            <path
+              d="M70 120c-32 0-42-48-5-52 6-32 56-38 72-10 32-10 52 32 20 52"
+            />
+            <path d="M75 120v40h90v-40M75 140h90" />
+            <path d="M100 160v-25M120 160v-25M140 160v-25" />
+          </g>
+        </symbol>
+        <symbol id="i-bag" viewBox="0 0 240 200">
+          <g class="o">
+            <path d="M55 70h130l12 115H43z" />
+            <path d="M90 70c0-45 60-45 60 0" />
+            <path d="M85 112c0 26 70 26 70 0" />
+            <path d="M110 145h20" />
+          </g>
+        </symbol>
+        <symbol id="i-gear" viewBox="0 0 240 200">
+          <g class="o">
+            <circle cx="90" cy="100" r="28" />
+            <circle
+              cx="90"
+              cy="100"
+              r="50"
+              stroke-dasharray="13 10"
+              style="stroke-width: 12"
+            />
+            <ellipse cx="170" cy="55" rx="15" ry="22" />
+            <path d="M170 77v100" />
+            <path d="M202 30v34c0 12 20 12 20 0V30M212 30v38M212 76v100" />
+          </g>
+        </symbol>
+        <symbol id="i-receipt" viewBox="0 0 240 200">
+          <g class="o">
+            <path d="M70 15h100v165l-17-12-16 12-17-12-16 12-17-12-17 12z" />
+            <path d="M95 55h50M95 85h50M95 115h30" />
+          </g>
+        </symbol>
+        <symbol id="i-swirl" viewBox="0 0 200 200">
+          <g class="o">
+            <path d="M20 190C20 90 90 20 180 40" />
+            <path d="M45 190C45 110 100 55 165 65" />
+            <path d="M70 190C70 125 110 90 150 90" />
+            <path d="M95 190C95 150 120 125 140 120" />
+            <circle cx="180" cy="40" r="6" />
+          </g>
+        </symbol>
+        <pattern id="kw" width="120" height="120" patternUnits="userSpaceOnUse">
+          <g class="o" style="stroke-width: 1.3">
+            <ellipse cx="60" cy="30" rx="14" ry="30" />
+            <ellipse cx="60" cy="90" rx="14" ry="30" />
+            <ellipse cx="30" cy="60" rx="30" ry="14" />
+            <ellipse cx="90" cy="60" rx="30" ry="14" />
+            <circle cx="60" cy="60" r="4" />
+            <circle cx="0" cy="0" r="5" />
+            <circle cx="120" cy="0" r="5" />
+            <circle cx="0" cy="120" r="5" />
+            <circle cx="120" cy="120" r="5" />
+          </g>
+        </pattern>
+      </defs>
+    </svg>
+    <div id="bg" aria-hidden="true">
+      <svg class="kwp" width="100%" height="100%">
+        <rect width="100%" height="100%" fill="url(#kw)" /></svg
+      ><svg class="hero" viewBox="0 0 240 200">
+        <use id="hu" href="#i-bowl" /></svg
+      ><svg class="cr" viewBox="0 0 200 200"><use href="#i-swirl" /></svg>
+    </div>
+    <div class="app">
+      <aside>
+        <svg class="swl" viewBox="0 0 200 200"><use href="#i-swirl" /></svg>
+        <div class="logo" id="lgo"></div>
+        <nav id="nav"></nav>
+        <div class="sp"></div>
+        <div class="lo">
+          <button class="nv" data-act="logout"><i>⎋</i>Logout</button>
+        </div>
+      </aside>
+      <main>
+        <div class="top">
+          <label class="srch">
+            <span class="search-ic" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="11" cy="11" r="7.5" />
+                <path d="m20.5 20.5-4.35-4.35" />
+              </svg>
+            </span>
+            <input id="q" placeholder="Cari menu, pesanan..." />
+          </label>
+          <button class="ib" id="bell" title="Notifikasi">
+            <svg
+              class="ui-ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+              <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+            </svg>
+          </button>
+          <button class="ib" id="th" title="Ganti tema">
+            <svg
+              class="ui-ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+          <button class="ib" id="lo2" data-act="logout" title="Logout">
+            <svg
+              class="ui-ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+          </button>
+        </div>
+        <div id="view"></div>
+      </main>
+      <div class="right" id="right"></div>
+    </div>
+    <div id="login"></div>
+    <div id="modal"><div class="mb" id="mb"></div></div>
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

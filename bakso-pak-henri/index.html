@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Bakso Pak Henri</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside class="side">
+      <div class="logo">
+        <div class="logo"><img src="images/logo (1).png" alt="Bakso Pak Henri"></div>
+      </div>
+      <div id="sn"></div>
+      <button
+        class="nav"
+        style="margin-top: auto"
+        onclick="toast('Anda telah keluar (demo)')"
+      >
+        <span class="i">⎋</span>Logout
+      </button>
+    </aside>
+
+    <main class="main">
+      <div class="mlogo">
+        <div class="logo" style="padding:0"><img src="images/logo.png" alt="Bakso Pak Henri" style="height:48px"></div>
+      </div>
+      <div class="top">
+  <label class="search">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    <input id="q" placeholder="Cari makanan..." oninput="renderMenu()">
+  </label>
+  <div class="bellwrap">
+    <div class="ib" role="button" aria-label="Notifikasi" onclick="toggleNotif()">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+      <span class="bdot" id="bdot"></span>
+    </div>
+    <div class="notif" id="notif"></div>
+  </div>
+  <div class="ib" role="button" aria-label="Profil" style="cursor:pointer" onclick="go('profil')">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+  </div>
+</div>
+
+      <section class="view on" id="v-dasbor">
+        <div class="mobloc box" style="padding: 14px 18px; display: none">
+          📍 <b>Henri</b> <span style="color: var(--mut)">· Jl.Dr.Mansyur</span>
+          <span class="status" style="margin: 0 0 0 8px"></span>
+        </div>
+        <div class="stats">
+          <div class="st"><span>Pesanan hari ini</span><b id="s1">0</b></div>
+          <div class="st"><span>Total Biaya</span><b id="s2">Rp 0</b></div>
+          <div class="st"><span>Menu aktif</span><b id="s3">0</b></div>
+        </div>
+        <h2>Menu</h2>
+        <div class="chips" id="chips"></div>
+        <div class="grid" id="grid"></div>
+        <div class="mobrec">
+          <h2>Pesanan Terkini</h2>
+          <div class="box" id="rec2"></div>
+        </div>
+      </section>
+
+      <section class="view" id="v-beranda">
+        <div class="hero">
+          <div class="hero-badge">🔥 Kuliner Legendaris Area USU Medan</div>
+          <h1 class="hero-title">
+            <span>Selamat datang di Bakso Pak Henri</span>
+            <span class="hero-bowl" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path
+                  d="M13 8c-1.2-2.2 1.2-3.8 0-6M18 7c-1.2-2.2 1.2-3.8 0-6M23 8c-1.2-2.2 1.2-3.8 0-6"
+                  stroke="#fce28b"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M7 15h22l-2-4H9l-2 4Z"
+                  fill="rgba(245,197,66,0.28)"
+                  stroke="#f5c542"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <circle cx="13.5" cy="13.5" r="2.6" fill="#f5c542" />
+                <circle cx="18.5" cy="13" r="2.8" fill="#fce28b" />
+                <circle cx="23" cy="13.8" r="2.3" fill="#d9971a" />
+                <path
+                  d="M5 16.5h26c0 8.5-5.8 14-13 14s-13-5.5-13-14Z"
+                  fill="url(#goldBowl)"
+                  stroke="#fff3c4"
+                  stroke-width="1.4"
+                />
+                <path
+                  d="M12.5 31.5h11"
+                  stroke="#f5c542"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+                <defs>
+                  <linearGradient id="goldBowl" x1="5" y1="16" x2="31" y2="31" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#ffe58f" />
+                    <stop offset="0.55" stop-color="#f5c542" />
+                    <stop offset="1" stop-color="#c48212" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </h1>
+          <p>
+            Lagi lapar atau butuh yang hangat-hangat? 
+            <p>
+              Pesan mie ayam, bakso, dan siomay favoritmu sekarang—tinggal pilih ambil di tempat atau langsung kami antar!
+            </p>
+          </p>
+          <div class="hero-actions">
+            <button class="btn hero-btn-main" onclick="go('dasbor')">
+              Lihat Menu
+            </button>
+            <a
+              class="hero-btn-ig"
+              href="https://www.instagram.com/bakso_pakhenri?dmpr=MXkxMTJsZ3NiYjF2OQ=="
+              target="_blank"
+              rel="noopener"
+            >
+              <svg
+                class="ig-ic"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              <span>@bakso_pakhenri</span>
+            </a>
+          </div>
+        </div>
+        <div class="box">
+          <b>Jam Buka</b>
+          <p style="color: var(--mut); margin-top: 6px">
+            Setiap hari, 09.00 – 21.00 WIB
+          </p>
+        </div>
+        <div class="box loc-card">
+          <div class="loc-head">
+            <div>
+              <b style="font-size: 17px">Lokasi Warung</b>
+              <p style="color: var(--mut); margin-top: 4px; font-size: 14px">
+                📍 Jl. Dr. Mansyur, Padang Bulan, Kec. Medan Baru (Area USU), Kota Medan
+              </p>
+            </div>
+            <a
+              class="btn loc-btn"
+              href="https://maps.app.goo.gl/nFY5WGKzrZKcmphx5"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg class="ic pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Petunjuk Arah
+            </a>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=3.567494, 98.655772&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+              title="Lokasi Bakso Pak Henri"
+            ></iframe>
+          </div>
+        </div>
+        <div class="box">
+          <b>Tentang Kami</b>
+          <p style="color: var(--mut); margin-top: 6px; line-height: 1.6">
+            Resep keluarga dengan kuah gurih dan bakso kenyal, dibuat segar
+            setiap hari.
+          </p>
+        </div>
+        <div class="box">
+          <b>Butuh Bantuan?</b>
+          <p style="color: var(--mut); margin-top: 6px; line-height: 1.6">
+            Jika ada kendala dengan pesanan Anda, silakan hubungi kami melalui
+            kontak berikut.
+          </p>
+          <div class="contact">
+  <a href="tel:+6281200000000"><span class="i">📞</span><div><b>Telepon</b><span>0812-0000-0000</span></div></a>
+  <a href="mailto:henri@baksopakhenri.id"><span class="i">✉️</span><div><b>Email</b><span>henri@baksopakhenri.id</span></div></a>
+</div>
+      </section>
+
+      <section class="view" id="v-pesanan">
+        <h2 style="margin-top: 0">Keranjang</h2>
+        <div class="box" id="cart"></div>
+        <h2>Riwayat Pesanan</h2>
+        <div class="box" id="hist"></div>
+      </section>
+
+      <section class="view" id="v-profil">
+        <div class="box" style="text-align: center">
+          <div class="av"><img src="images/Logo.png" alt="Henri" /></div>
+          <h2 style="margin: 0">Henri</h2>
+          <p style="color: var(--mut)">Pemilik · Bakso Pak Henri</p>
+        </div>
+        <div class="box">
+          <div class="row"><span>Alamat</span><b>Jl. Dr. Mansyur</b></div>
+          <div class="row"><span>Telepon</span><b>0812-0000-0000</b></div>
+          <div class="row"><span>Email</span><b>henri@baksopakhenri.id</b></div>
+        </div>
+      </section>
+
+      <section class="view" id="v-pengaturan">
+        <div class="box">
+          <div class="set">
+            <span>Mode terang</span
+            ><button class="sw" id="swT" onclick="toggleTheme()"></button>
+          </div>
+          <div class="set">
+            <span>Notifikasi pesanan</span
+            ><button
+              class="sw on"
+              onclick="this.classList.toggle('on')"
+            ></button>
+          </div>
+          <div class="set"><span>Bahasa</span><b>Indonesia</b></div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="right">
+      <div class="prof">
+        <div class="av"><img src="images/Logo.png" alt="Henri" /></div>
+        <b style="font-size: 18px">Bakso Pak Henri</b>
+        <div class="loc"><svg class="ic pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Jl.Dr.Mansyur</div>
+        <div class="status"></div>
+      </div>
+      <h2>Pesanan Terkini</h2>
+      <div id="rec"></div>
+    </aside>
+
+    <nav class="bot" id="bn"></nav>
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
